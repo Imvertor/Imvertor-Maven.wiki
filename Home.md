@@ -10,7 +10,7 @@ Imvertor [dashboard](http://www.imvertor.org/imvertor-executor/dashboard)
 provides access to jobs, models and regression tests. 
 Some functions require login by User name and PIN code, as supplied by administrator.
 
-The dashboard is not in GIT/Open source and is a XSLweb implementatiuon, integrated in Enterprise Architect.
+The dashboard is not in GIT/Open source and is a XSLweb implementation, integrated in Enterprise Architect.
 
 The Dashboard is created and currently hosted by [Armatiek BV](http://www.armatiek.nl).
 
