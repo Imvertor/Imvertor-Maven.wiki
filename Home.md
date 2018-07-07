@@ -1,4 +1,4 @@
-Welcome to the Imvertor wiki!
+**Welcome to the Imvertor wiki!**
 
 ## Introduction
 
@@ -15,7 +15,7 @@ Most of the code is in XSLT 2.0, but these stylesheets are executed from within 
 
 Imvertor is released frequently, as it covers requirements layed out by several users.
  
-- [Building the application](Build)
+- [Building Imvertor](Build)
 - [Release notes](Build-rn)
 
 ## Setting up a configuration
@@ -46,3 +46,5 @@ Linked Matter also provides an Imvertor [dashboard](ttp://imvertor.linkedmatter.
 This gives access to jobs, models and regression tests. 
 
 Some of these Linked Matter functions require login by user name and PIN code, as supplied by an administrator, as part of the Linked Matter Imvertor SAAS.
+
+
