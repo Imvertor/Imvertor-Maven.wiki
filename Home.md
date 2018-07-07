@@ -1,5 +1,7 @@
 Welcome to the Imvertor wiki!
 
+# Introduction
+
 [Imvertor](http://www.imvertor.org/) 
 is a system for transforming UML models into a number of technical specifications. 
 It is built by users for users, and is 100% fit for the tasks it is designed for.
@@ -14,8 +16,11 @@ The dashboard is not in GIT/Open source and is a XSLweb implementation, integrat
 
 The Dashboard is created and currently hosted by [Armatiek BV](http://www.armatiek.nl).
 
-Topic:
+## Messages
 
 - [Association without name](msg-ARO1MBSA2)
-- [Test page 2](Test-page2)
-- Test page 3
+
+## Release notes
+
+- [Imvertor 1.45](rn-1.45)
+
