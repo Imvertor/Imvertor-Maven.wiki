@@ -1,16 +1,13 @@
 **Welcome to the Imvertor wiki!**
 
-## Introduction
-
 [Imvertor](http://www.imvertor.org/) 
 is a system for transforming UML models into a number of technical specifications. 
-It is built by users for users, and is 100% fit for the tasks it is designed for.
 
-Imvertor is in GIT/Open source and is a fully functional java application.
+It is built by users for users, and is 100% fit for the tasks it is designed for.
 
 ## Building Imvertor
 
-Imvertor is build as a Java application. 
+Imvertor is a Java application. 
 Most of the code is in XSLT 2.0, but these stylesheets are executed from within a Java environment which orchestrates the calls.
 
 Imvertor is released frequently, as it covers requirements layed out by several users.
