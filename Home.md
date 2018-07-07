@@ -22,10 +22,20 @@ Imvertor is released frequently, as it covers requirements layed out by several 
 
 TODO
 
+- Metamodel
+- Tagged value sets
+- Catalogus
+- Schema rules
+- Compare rules
+- Notes field
+- Branding van het report
+- Versioneringsregels
+- [Conceptual schemas, external model constructs](info-IMVERTORCONCEPTUALSCHEMAS)
+ 
 ## Running Imvertor
 
-
 TODO
+
 
 ## Imvertor results
 The results of an Imvertor run are packed in a ZIP file. It consists of a small Readme.txt and a set of folders. 
