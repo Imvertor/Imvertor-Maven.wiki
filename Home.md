@@ -47,13 +47,12 @@ Depending on the parameters you ass to imvertor, and the configuration you have 
 - [Messages](Results-msg)
 - [The catalog](Results-catalog)
 
-## Relation second party tooling
+## Relation to second party tooling
 
-[Linked Matter](http://imvertor.linkedmatter.com/) provides access to the latest builds of Imvertor. This takes the form of an Enterprise Architect add-in.  
+[Linked Matter](https://www.linkedmatter.com/) provides access to the latest builds of Imvertor. This takes the form of an Enterprise Architect add-in.  
 
-Linked Matter also provides an Imvertor [dashboard](ttp://imvertor.linkedmatter.com/imvertor-executor/dashboard). 
+Linked Matter also provides an Imvertor [dashboard](http://imvertor.linkedmatter.com/imvertor-executor/dashboard). 
 This gives access to jobs, models and regression tests. 
 
 Some of these Linked Matter functions require login by user name and PIN code, as supplied by an administrator, as part of the Linked Matter Imvertor SAAS.
-
 
