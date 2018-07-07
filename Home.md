@@ -14,3 +14,8 @@ The dashboard is not in GIT/Open source and is a XSLweb implementation, integrat
 
 The Dashboard is created and currently hosted by [Armatiek BV](http://www.armatiek.nl).
 
+Topic:
+
+- [Test page 1](https://github.com/Imvertor/Imvertor-Maven/wiki/Test-page1.md)
+- [Test page 2](https://github.com/Imvertor/Imvertor-Maven/wiki/TestFolder/Test-page2.md)
+- Test page 3
