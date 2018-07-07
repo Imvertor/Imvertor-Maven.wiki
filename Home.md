@@ -33,6 +33,8 @@ TODO
 
 TODO
 
+- [Parameters passed](Running-cli)
+
 
 ## Imvertor results
 The results of an Imvertor run are packed in a ZIP file. It consists of a small Readme.txt and a set of folders. 
