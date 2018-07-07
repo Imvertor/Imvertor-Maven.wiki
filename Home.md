@@ -16,6 +16,10 @@ The dashboard is not in GIT/Open source and is a XSLweb implementation, integrat
 
 The Dashboard is created and currently hosted by [Armatiek BV](http://www.armatiek.nl).
 
+## Info pages
+
+- [Conceptual schemas, external model constructs](info-IMVERTORCONCEPTUALSCHEMAS)
+
 ## Messages
 
 - [Association without name](msg-ARO1MBSA2)
