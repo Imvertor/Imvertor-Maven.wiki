@@ -4,8 +4,10 @@
   - techniek. De opzet en inrichting van Imvertor. Bijvoorbeeld: de wijze waarop validatie modulen zijn gebouwd. 
   - functionaliteit. De werking van Imvertor. Bijvoorbeeld: welke parameters/properties zijn er? 
 - 2 Imvertor SaaS documentatie. Dit betreft dan documentatie die puur de SaaS oplossing betreft en die meebeweegt met de (closed source) SaaS software. 
-- 3 Algemene werkprincipes en technieken. Dit is generieke documentatie, voor iedereen mogelijk relevant.
+- 3 Algemene werkprincipes en technieken. Dit is generieke documentatie, voor iedereen mogelijk relevant. 
 - 4 Klantspecifieke documentatie. Dit is documentatie die voor één klant is bedoeld maar waar iedereen zijn/haar voordeel mee kan doen.
+
+Documentatie over niet m.b.t. tooling die gebruik maakt van Imvertor (bijv. m.b.t. werkzaamheden binnen Enterprise Architect) is alleen op niveau 3 en 4 te vinden.
 
 Verwijzingen vinden plaats vanuit 4 naar (3 naar 2 naar) 1, niet andersom.
 
